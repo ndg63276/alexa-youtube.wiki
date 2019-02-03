@@ -3,9 +3,9 @@ This page was created using the guide [@tal9000v2](https://github.com/tal9000v2)
 First, log into the AWS Console and go into Lambda and Create a Function:
 ![](https://user-images.githubusercontent.com/7674619/50059800-565d4a80-0140-11e9-9a56-35559f1a7be3.png)
 
-Select the Blueprints and select alexa-skills-color-expert-python (you can search for "alexa" to find it. Then hit Configure
+Select the Blueprints and select alexa-skills-kit-color-expert-python (you can search for "alexa" to find it). Then hit Configure
 
-Fill out the information. Give you Function a name. Probably something like "YouTube".
+Fill out the information. Give your function a name. Probably something like "YouTube".
 Then select a new customer role. Give it a name like "basic_lambda_execution" and select the Lambda@Edge Permissions. Down below select "Disable" on the SkillID Verification. NOTE: You can change this later if you want to lock this down. But for now, just leave it as disabled. The rest leave alone. Then "Create" your function.
 ![](https://user-images.githubusercontent.com/7674619/50059847-fa46f600-0140-11e9-96f5-87aba1178e3a.png)
 ![](https://user-images.githubusercontent.com/7674619/50059859-2ebab200-0141-11e9-9ecb-52524a367365.png)
