@@ -1,6 +1,12 @@
 This page was created using the guide [@tal9000v2](https://github.com/tal9000v2) put together, big thanks to him.
 
-First, log into the AWS Console and go into Lambda and Create a Function:
+First, log into the AWS Console and go into Lambda. Choose your region as one of:
+- US East (N. Virginia)
+- EU (Ireland)
+- US West (Oregon)
+- Asia Pacific (Tokyo)
+
+Then click Create a Function:
 ![](https://user-images.githubusercontent.com/7674619/50059800-565d4a80-0140-11e9-9a56-35559f1a7be3.png)
 
 Select the Blueprints and select alexa-skills-kit-color-expert-python (you can search for "alexa" to find it). Then hit Configure
