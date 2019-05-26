@@ -8,7 +8,7 @@ First, log into the AWS Console and go into Lambda. Choose your region as one of
 
 Then click Create Function. Select "Author From Scratch". Give your function a name. Probably something like "YouTube". Under Runtime, choose Python 2.7.
 
-Under Permissions, click "Choose or Create an Execution Role", then "Create a nedw role with basic lambda permissions".
+Under Permissions, click "Choose or Create an Execution Role", then "Create a new role with basic lambda permissions".
 
 When it has done the creation, on the new screen, under "Add Triggers", click "Alexa Skills Kit".
 Down below select "Disable" on the Skill ID Verification.[US West (Oregon)](https://us-west-2.console.aws.amazon.com/lambda/home?region=us-west-2#/functions)
