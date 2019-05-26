@@ -1,19 +1,17 @@
 This page was created using the guide [@tal9000v2](https://github.com/tal9000v2) put together, big thanks to him.
 
 First, log into the AWS Console and go into Lambda. Choose your region as one of:
-- US East (N. Virginia)
-- EU (Ireland)
-- US West (Oregon)
-- Asia Pacific (Tokyo)
+- [US East (N. Virginia)](https://console.aws.amazon.com/lambda/home?region=us-east-1#/functions)
+- [EU (Ireland)](https://eu-west-1.console.aws.amazon.com/lambda/home?region=eu-west-1#/functions)
+- [US West (Oregon)](https://us-west-2.console.aws.amazon.com/lambda/home?region=us-west-2#/functions)
+- [Asia Pacific (Tokyo)](https://ap-northeast-1.console.aws.amazon.com/lambda/home?region=ap-northeast-1#/functions)
 
-Then click Create a Function:
-![](https://user-images.githubusercontent.com/7674619/50059800-565d4a80-0140-11e9-9a56-35559f1a7be3.png)
+Then click Create Function. Select "Author From Scratch". Give your function a name. Probably something like "YouTube". Under Runtime, choose Python 2.7.
 
-Select the Blueprints and select alexa-skills-kit-color-expert-python (you can search for "alexa" to find it). Then hit Configure
+Under Permissions, click "Choose or Create an Execution Role", then "Create a nedw role with basic lambda permissions".
 
-Fill out the information. Give your function a name. Probably something like "YouTube".
-Then select a new customer role. Give it a name like "basic_lambda_execution" and select the Lambda@Edge Permissions. Down below select "Disable" on the SkillID Verification. NOTE: You can change this later if you want to lock this down. But for now, just leave it as disabled. The rest leave alone. Then "Create" your function.
-![](https://user-images.githubusercontent.com/7674619/50059847-fa46f600-0140-11e9-96f5-87aba1178e3a.png)
+When it has done the creation, on the new screen, under "Add Triggers", click "Alexa Skills Kit".
+Down below select "Disable" on the Skill ID Verification.[US West (Oregon)](https://us-west-2.console.aws.amazon.com/lambda/home?region=us-west-2#/functions)
 ![](https://user-images.githubusercontent.com/7674619/50059859-2ebab200-0141-11e9-9ecb-52524a367365.png)
 
 Now you've got your basic Lambda Function setup. Will look like this.
