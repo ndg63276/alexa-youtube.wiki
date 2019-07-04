@@ -1,6 +1,8 @@
 This page was created using the guide [@tal9000v2](https://github.com/tal9000v2) put together, big thanks to him.
 
-First, log into the AWS Console and go into Lambda. Choose your region as one of:
+First, get your Google API key, following instructions [here](https://www.slickremix.com/docs/get-api-key-for-youtube/).
+
+Then, log into the AWS Console and go into Lambda. Choose your region as one of:
 - [US East (N. Virginia)](https://console.aws.amazon.com/lambda/home?region=us-east-1#/functions)
 - [EU (Ireland)](https://eu-west-1.console.aws.amazon.com/lambda/home?region=eu-west-1#/functions)
 - [US West (Oregon)](https://us-west-2.console.aws.amazon.com/lambda/home?region=us-west-2#/functions)
@@ -11,13 +13,13 @@ Then click Create Function. Select "Author From Scratch". Give your function a n
 Under Permissions, click "Choose or Create an Execution Role", then "Create a new role with basic lambda permissions".
 
 When it has done the creation, on the new screen, under "Add Triggers", click "Alexa Skills Kit".
-Down below select "Disable" on the Skill ID Verification.[US West (Oregon)](https://us-west-2.console.aws.amazon.com/lambda/home?region=us-west-2#/functions)
+Down below select "Disable" on the Skill ID Verification.
 ![](https://user-images.githubusercontent.com/7674619/50059859-2ebab200-0141-11e9-9ecb-52524a367365.png)
 
 Now you've got your basic Lambda Function setup. Will look like this.
 ![](https://user-images.githubusercontent.com/7674619/50059877-6aee1280-0141-11e9-915a-5f49c97f38d8.png)
 
-Now lets get the Function updated with @ndg63276 goods. Go and upload the zipfile which you can download from his repo here : https://github.com/ndg63276/alexa-youtube
+Now lets get the Function updated with @ndg63276 goods. Go and upload the lambda_function.zip which you can download from the repo [here](https://github.com/ndg63276/alexa-youtube/blob/master/lambda_function.zip).
 ![](https://user-images.githubusercontent.com/7674619/50059899-b0124480-0141-11e9-9bcc-53060f92da90.png)
 
 Download that zipfile locally. After you have it, let's upload that into your Lambda Function.
